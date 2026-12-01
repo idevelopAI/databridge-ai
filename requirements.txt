@@ -1,9 +1,9 @@
-fastapi==0.156.4
-langchain==1.4.6
-langchain-google-genai==4.4.2
+fastapi==0.165.0
+langchain==1.5.2
+langchain-google-genai==4.5.3
 psycopg2-binary==2.9.13
 prometheus-client==0.26.0
 python-dotenv==1.2.4
-sqlalchemy==2.1.5
-sqlglot==30.24.0
-uvicorn==0.54.0
+sqlalchemy==2.1.9
+sqlglot==30.35.0
+uvicorn==0.55.0
